@@ -1,20 +1,20 @@
 class Myx < Formula
   desc "A lean, beautiful terminal Spotify player"
   homepage "https://github.com/HaseebKhalid1507/Myx"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/HaseebKhalid1507/Myx/releases/download/v0.5.0/myx-aarch64-apple-darwin.tar.gz"
-      sha256 "796248ed553ec752a108705200c1a58a9b92ae11d7e779e1d34d13f1ef16f4fa"
+      url "https://github.com/HaseebKhalid1507/Myx/releases/download/v0.6.0/myx-aarch64-apple-darwin.tar.gz"
+      sha256 "3fade368b858f8c9a6e40d537344d1e9d8404a34207ee0148ae8ce351713b23b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/HaseebKhalid1507/Myx/releases/download/v0.5.0/myx-x86_64-apple-darwin.tar.gz"
-      sha256 "20fd06bc686fa4e1f56ae5ddb11e0fcf37310c49a0694a162ff560d3c7ea75be"
+      url "https://github.com/HaseebKhalid1507/Myx/releases/download/v0.6.0/myx-x86_64-apple-darwin.tar.gz"
+      sha256 "3ca85f5a5841f76836c6de91c17a37de4109bdc9c764bffd69dc5448a24ab45d"
     end
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/HaseebKhalid1507/Myx/releases/download/v0.5.0/myx-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "00d00f235269051c8b59f04595c6b63b2785ad23054f385a18a51fa10ed10ea2"
+    url "https://github.com/HaseebKhalid1507/Myx/releases/download/v0.6.0/myx-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "747427d8623ed3ba343fe37cfebb97ad08d8ab2cbb7ecc25eb82e3ef442fc361"
   end
   license "MIT"
 
