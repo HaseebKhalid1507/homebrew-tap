@@ -1,8 +1,8 @@
 class Synaps < Formula
   desc "Terminal-native AI agent runtime built in Rust"
   homepage "https://github.com/HaseebKhalid1507/SynapsCLI"
-  url "https://github.com/HaseebKhalid1507/SynapsCLI/archive/refs/tags/v0.12.0.tar.gz"
-  sha256 "8c9e517adcedca97dd37229817884870b132b35ba2eaa5eee35a7faa3e401624"
+  url "https://github.com/HaseebKhalid1507/SynapsCLI/archive/refs/tags/v0.13.0.tar.gz"
+  sha256 "7f24467f06a4257c0aa104f01ec68a6ca38a8f4a12cea7095b04a65444b9c15d"
   license "Apache-2.0"
 
   depends_on "rust" => :build
